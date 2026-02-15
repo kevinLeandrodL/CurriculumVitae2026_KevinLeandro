@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CV Interactivo - Kevin Leandro Huaman De La Cruz | Data Analyst">
+    <title>Kevin Leandro | Data Analyst</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <img src="img/perfil.jpg" alt="Kevin Leandro" class="logo-img">
+                <span>Kevin Leandro</span>
+            </div>
+            <button class="sidebar-toggle" id="sidebarToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="#perfil" class="nav-item active" data-section="perfil">
+                <i class="fas fa-user"></i>
+                <span>Perfil</span>
+            </a>
+            <a href="#experiencia" class="nav-item" data-section="experiencia">
+                <i class="fas fa-briefcase"></i>
+                <span>Experiencia</span>
+            </a>
+            <a href="#educacion" class="nav-item" data-section="educacion">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Educación</span>
+            </a>
+            <a href="#habilidades" class="nav-item" data-section="habilidades">
+                <i class="fas fa-code"></i>
+                <span>Habilidades</span>
+            </a>
+            <a href="#proyectos" class="nav-item" data-section="proyectos">
+                <i class="fas fa-folder-open"></i>
+                <span>Proyectos</span>
+            </a>
+            <a href="#contacto" class="nav-item" data-section="contacto">
+                <i class="fas fa-envelope"></i>
+                <span>Contacto</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <div class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+                <span>Modo Oscuro</span>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Top Bar -->
+        <header class="topbar">
+            <div class="topbar-left">
+                <button class="mobile-toggle" id="mobileToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <h1 class="page-title">Perfil Profesional</h1>
+            </div>
+            <div class="topbar-right">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Buscar...">
+                </div>
+                <button class="theme-toggle-btn" id="themeToggleBtn" title="Cambiar tema">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="btn-download-cv" id="btnDownloadCV" title="Descargar CV">
+                    <i class="fas fa-download"></i>
+                    <span>Descarga CV</span>
+                </button>
+                <div class="user-profile">
+                    <img src="img/perfil.jpg" alt="Kevin Leandro">
+                    <span>Kevin Leandro</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Perfil Section -->
+        <section id="perfil" class="content-section active">
+            <div class="section-header" data-aos="fade-down">
+                <h2><i class="fas fa-user"></i> Perfil Profesional</h2>
+                <p>Python | SQL | Cloud Computing (AWS/GCP) | REST APIs | Bigquery | ETL´s | Power Bi | Microsoft
+                    Office Excel | Figma | Machine Learning | CRM Salesforce | Big data | SQL Server | Google Sheet |
+                    AppScript | Metologia Scrum | Jira | Slack | Teams | Gemini Gemas.</p>
+            </div>
+
+            <div class="profile-grid">
+                <div class="profile-card" data-aos="fade-right">
+                    <div class="profile-header">
+                        <div class="profile-avatar">
+                            <img src="img/perfil.jpg" alt="Kevin Leandro Huaman De La Cruz">
+                            <div class="status-indicator online"></div>
+                        </div>
+                        <h2>Kevin Leandro Huaman De La Cruz</h2>
+                        <p class="profile-title">Ingeniero de Datos</p>
+                        <div class="profile-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>San borja, Lima, Perú</span>
+                        </div>
+                    </div>
+
+                    <div class="profile-stats">
+                        <div class="profile-stat">
+                            <i class="fas fa-briefcase"></i>
+                            <div>
+                                <strong>2+</strong>
+                                <span>Años Experiencia</span>
+                            </div>
+                        </div>
+                        <div class="profile-stat">
+                            <i class="fas fa-project-diagram"></i>
+                            <div>
+                                <strong>15+</strong>
+                                <span>Proyectos</span>
+                            </div>
+                        </div>
+                        <div class="profile-stat">
+                            <i class="fas fa-award"></i>
+                            <div>
+                                <strong>4</strong>
+                                <span>Empresas</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="profile-social">
+                        <a href="https://www.linkedin.com/in/kevinleandrodl/" target="_blank"
+                            class="social-link linkedin"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/kevinleandrodl" target="_blank" class="social-link github"><i
+                                class="fab fa-github"></i></a>
+                        <a href="mailto:kevinleandrodl@gmail.com" class="social-link email"><i
+                                class="fas fa-envelope"></i></a>
+                        <a href="tel:+51994266792" class="social-link email"><i class="fas fa-phone"></i></a>
+                    </div>
+                </div>
+
+                <div class="profile-details" data-aos="fade-left">
+                    <div class="detail-card">
+                        <h3><i class="fas fa-quote-left"></i> Sobre Mí</h3>
+                        <p>Bachiller en Ingeniería de Sistemas con 2 años de experiencia en ingeniería y análisis de
+                            datos, participando en proyectos de alto impacto en los sectores bancario, seguros y
+                            financiero.</p>
+                        <p>Experiencia en gestión de datos, integración de fuentes, automatización de procesos y
+                            optimización de flujos de información, contribuyendo a la mejora de la eficiencia operativa,
+                            reducción de tiempos de procesamiento, control financiero y soporte a la toma de decisiones
+                            basada en datos en entornos corporativos.</p>
+                        <p>Profesional analítico y orientado a resultados, con competencias en arquitecturas de datos,
+                            pipelines, modelamiento de datos, calidad de datos y visualización de información.</p>
+                    </div>
+
+                    <div class="detail-card">
+                        <h3><i class="fas fa-bullseye"></i> Especialidades</h3>
+                        <p class="specialties-intro">Áreas de dominio técnico y experiencia comprobada en proyectos de
+                            alto impacto</p>
+                        <div class="specialties-chart">
+                            <canvas id="specialtiesChart"></canvas>
+                        </div>
+                        <div class="specialties-legend">
+                            <div class="legend-item">
+                                <span class="legend-dot" style="background: #13599B;"></span>
+                                <div class="legend-text">
+                                    <strong>Business Intelligence</strong>
+                                    <small>Dashboards ejecutivos, KPIs y análisis de negocio</small>
+                                </div>
+                            </div>
+                            <div class="legend-item">
+                                <span class="legend-dot" style="background: #0F3D74;"></span>
+                                <div class="legend-text">
+                                    <strong>Pipelines ETL</strong>
+                                    <small>Automatización y transformación de datos a escala</small>
+                                </div>
+                            </div>
+                            <div class="legend-item">
+                                <span class="legend-dot" style="background: #50B6FF;"></span>
+                                <div class="legend-text">
+                                    <strong>Cloud Computing</strong>
+                                    <small>AWS, GCP, BigQuery</small>
+                                </div>
+                            </div>
+                            <div class="legend-item">
+                                <span class="legend-dot" style="background: #1A2E54;"></span>
+                                <div class="legend-text">
+                                    <strong>Machine Learning</strong>
+                                    <small>Detección de fraude y modelos predictivos</small>
+                                </div>
+                            </div>
+                            <div class="legend-item">
+                                <span class="legend-dot" style="background: #19213A;"></span>
+                                <div class="legend-text">
+                                    <strong>Visualización</strong>
+                                    <small>Power BI, Looker Studio y storytelling con datos</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="detail-card">
+                        <h3><i class="fas fa-chart-line"></i> Sectores de Experiencia</h3>
+                        <p class="sectors-intro">Industrias donde he aplicado soluciones de datos con resultados
+                            medibles</p>
+                        <div class="sector-items">
+                            <div class="sector-item" data-aos="fade-right" data-aos-delay="100">
+                                <div class="sector-icon">
+                                    <i class="fas fa-university"></i>
+                                </div>
+                                <div class="sector-info">
+                                    <h4>Banca</h4>
+                                    <p class="sector-description">Análisis de riesgo operacional y prevención de fraude
+                                    </p>
+                                    <div class="sector-skills">
+                                        <span class="skill-tag">Python</span>
+                                        <span class="skill-tag">BigQuery</span>
+                                        <span class="skill-tag">ML</span>
+                                    </div>
+                                </div>
+                                <div class="sector-badge">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                            </div>
+                            <div class="sector-item" data-aos="fade-right" data-aos-delay="200">
+                                <div class="sector-icon">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
+                                <div class="sector-info">
+                                    <h4>Seguros</h4>
+                                    <p class="sector-description">Automatización de siniestros y optimización de costos
+                                    </p>
+                                    <div class="sector-skills">
+                                        <span class="skill-tag">Power BI</span>
+                                        <span class="skill-tag">SQL</span>
+                                        <span class="skill-tag">ETL</span>
+                                    </div>
+                                </div>
+                                <div class="sector-badge">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                            </div>
+                            <div class="sector-item" data-aos="fade-right" data-aos-delay="300">
+                                <div class="sector-icon">
+                                    <i class="fas fa-credit-card"></i>
+                                </div>
+                                <div class="sector-info">
+                                    <h4>Finanzas</h4>
+                                    <p class="sector-description">Monitoreo de transacciones y análisis en tiempo real
+                                    </p>
+                                    <div class="sector-skills">
+                                        <span class="skill-tag">DAX</span>
+                                        <span class="skill-tag">APIs</span>
+                                        <span class="skill-tag">Python</span>
+                                    </div>
+                                </div>
+                                <div class="sector-badge">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                            </div>
+                            <div class="sector-item" data-aos="fade-right" data-aos-delay="400">
+                                <div class="sector-icon">
+                                    <i class="fas fa-graduation-cap"></i>
+                                </div>
+                                <div class="sector-info">
+                                    <h4>Tesoreria</h4>
+                                    <p class="sector-description">Integración de sistemas y reportería financiera</p>
+                                    <div class="sector-skills">
+                                        <span class="skill-tag">MySQL</span>
+                                        <span class="skill-tag">Excel VBA</span>
+                                        <span class="skill-tag">Apps Script</span>
+                                    </div>
+                                </div>
+                                <div class="sector-badge">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experiencia Section -->
+        <section id="experiencia" class="content-section">
+            <div class="section-header" data-aos="fade-down">
+                <h2><i class="fas fa-briefcase"></i> Experiencia Profesional</h2>
+                <p>Trayectoria laboral en análisis de datos y business intelligence</p>
+            </div>
+
+            <div class="experience-timeline">
+                <div class="experience-item" data-aos="fade-up">
+                    <div class="experience-marker current"></div>
+                    <div class="experience-content">
+                        <div class="experience-header">
+                            <div>
+                                <h3>Root Cause Analysis</h3>
+                                <h4>BBVA - San Isidro</h4>
+                            </div>
+                            <span class="experience-date">Abr 2025 - Feb 2026</span>
+                        </div>
+                        <p class="experience-description">
+                            • Realicé análisis de riesgo operativo y prevención de fraude sobre datos transaccionales en
+                            tiempo real utilizando BigQuery y Looker Studio, identificando causas de fallas en
+                            transacciones bancarias y patrones de incidencias.
+                            <br><br>• Desarrollé consultas SQL avanzadas en BigQuery y procesos analíticos con Python
+                            (Pandas)
+                            para la detección de anomalías, correlación de eventos transaccionales y análisis de
+                            comportamiento financiero.
+                            <br><br>• Automatizé procesos de análisis de incidencias operativas y cumplimiento normativo
+                            usando
+                            Google Apps Script y Excel VBA, integrando datos de auditoría, operaciones y control
+                            interno.
+                        </p>
+                        <div class="experience-achievements">
+                            <h5>Logros Destacados:</h5>
+                            <ul>
+                                <li>Implementé automatizaciones escalables integrando APIs de Gemini y Python,
+                                    logrando una reducción del 60% en el tiempo operativo asociado al análisis de
+                                    riesgos, detección de anomalías y generación de reportes transaccionales.</li>
+                                <li>Optimicé procesos de análisis de datos financieros en tiempo real utilizando
+                                    BigQuery y SQL, reduciendo los tiempos de consulta y mejorando la disponibilidad de
+                                    información para la gestión de riesgo y fraude.</li>
+                                <li>Automatizé el procesamiento y consolidación de información operativa mediante Google
+                                    Apps Script y Excel VBA, disminuyendo la carga manual y acelerando la entrega de
+                                    reportes de cumplimiento y control interno.</li>
+                            </ul>
+                        </div>
+                        <div class="experience-tech">
+                            <span class="tech-badge">BigQuery</span>
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">Looker Studio</span>
+                            <span class="tech-badge">SQL</span>
+                            <span class="tech-badge">Machine Learning</span>
+                            <span class="tech-badge">Apps Script</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="experience-item" data-aos="fade-up">
+                    <div class="experience-marker"></div>
+                    <div class="experience-content">
+                        <div class="experience-header">
+                            <div>
+                                <h3>Data Analyst Freelance</h3>
+                                <h4>IZIPAY - Miraflores</h4>
+                            </div>
+                            <span class="experience-date">Ene 2025 - Feb 2025</span>
+                        </div>
+                        <p class="experience-description">
+                            • Implementé sistema integral de monitoreo de KPIs con modelado en Power BI, conectando
+                            datos transaccionales de fuentes diferentes con actualización en tiempo real.
+                            <br><br>• Creé consultas SQL avanzadas con CTEs recursivas, funciones de ventana y
+                            optimización de índices en SQL Server para análisis de patrones transaccionales.
+                            <br><br>• Diseñé pipeline ETL con Python (pandas, numpy, sqlalchemy) integrando APIs
+                            financieras y bases de datos relacionales con procesamiento. Automatizar procesos de ETL y
+                            generación de informes mediante Excel VBA y Python scripts.
+
+                        </p>
+                        <div class="experience-achievements">
+                            <h5>Logros Destacados:</h5>
+                            <ul>
+                                <li>Implementé dashboards ejecutivos en Power BI con DAX avanzado y segmentación
+                                    dinámica que permitieron identificar anomalías transaccionales en tiempo real.</li>
+                                <li>Desarrollé solución ETL integral con Python y SQL Server que redujo procesamiento de
+                                    datos transaccionales. </li>
+                                <li>Automatizé reportes mensuales de conciliación de pagos con Python y tablas
+                                    dinámicas en Excel, acelerando la
+                                    entrega de información a equipos financieros y comerciales
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="experience-tech">
+                            <span class="tech-badge">Power BI</span>
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">SQL Server</span>
+                            <span class="tech-badge">DAX</span>
+                            <span class="tech-badge">Excel VBA</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="experience-item" data-aos="fade-up">
+                    <div class="experience-marker"></div>
+                    <div class="experience-content">
+                        <div class="experience-header">
+                            <div>
+                                <h3>Data Analyst</h3>
+                                <h4>RIMAC - San Isidro</h4>
+                            </div>
+                            <span class="experience-date">Ene 2024 - Dic 2024</span>
+                        </div>
+                        <p class="experience-description">
+                            • Creación de sistemas automatizados de siniestro, pólizas y conciliación bancaria y
+                            análisis en Google Cloud.
+                            <br>• Definir y monitorear KPIs mediante la integración de datos de múltiples fuentes en
+                            Power BI.
+                            <br>• Desarrollar scripts SQL avanzados en BigQuery para análisis y optimización de
+                            consultas complejas.
+                            <br>• Desarrollar y optimizar pipelines de datos automatizados integrando múltiples
+                            fuentes mediante Python.
+
+                        </p>
+                        <div class="experience-achievements">
+                            <h5>Logros Destacados:</h5>
+                            <ul>
+                                <li>Optimicé consultas SQL en BigQuery reduciendo los costos de procesamiento en un 65%
+                                    y mejorando los tiempos de respuesta. </li>
+                                <li>Automatice reportes de pólizas mensuales y trimestrales en Excel elaboración de
+                                    macros para la generación de informes, impulsado con Python para la extracción y
+                                    transformación de datos desde Google Cloud Bigquery. </li>
+                                <li>Elabore dashboards dinámicos e interactivos en Power BI en código DAX y Power Query
+                                    para la transformación de datos, la visualización y análisis de métricas de insight
+                                    y KPI. </li>
+                            </ul>
+                        </div>
+                        <div class="experience-tech">
+                            <span class="tech-badge">BigQuery</span>
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">Power BI</span>
+                            <span class="tech-badge">Google Cloud</span>
+                            <span class="tech-badge">SQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="experience-item" data-aos="fade-up">
+                    <div class="experience-marker"></div>
+                    <div class="experience-content">
+                        <div class="experience-header">
+                            <div>
+                                <h3>Data Analysis Intern</h3>
+                                <h4>PUCP - San Miguel</h4>
+                            </div>
+                            <span class="experience-date">Mar 2023 - Dic 2023</span>
+                        </div>
+                        <p class="experience-description">
+                            <br>• Optimización de procesos de extracción, transformación y carga de datos usando Python
+                            y MySQL.
+                            <br>• Automatizar reportes usando Excel VBA y conexiones a bases de datos MySQL.
+                            <br>• Diseño de dashboards interactivos en Power BI para visualización de métricas
+                            financieras en insight.
+
+                        </p>
+                        <div class="experience-achievements">
+                            <h5>Logros Destacados:</h5>
+                            <ul>
+                                <li>Implementé pipeline ETL en Python para integración de datos financieros en MySQL,
+                                    reduciendo errores de reporting en 95% en Power BI. (Proyecto: Sistema Alerta
+                                    Temprana). </li>
+                                <li>Diseñé ETL en MySQL para integración de pagos de matrícula con ERP universitario,
+                                    eliminando errores manuales y scripts escalables para la implementación de
+                                    pipelines. </li>
+                                <li>Optimicé script de SQL para facturación masiva, reduciendo tiempo de procesamiento e
+                                    implementación de scripts SQL para seguimiento de becas y descuentos, mejorando
+                                    control presupuestal </li>
+                            </ul>
+                        </div>
+                        <div class="experience-tech">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">MySQL</span>
+                            <span class="tech-badge">Power BI</span>
+                            <span class="tech-badge">Excel VBA</span>
+                            <span class="tech-badge">Apps Script</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Educación Section -->
+        <section id="educacion" class="content-section">
+            <div class="section-header" data-aos="fade-down">
+                <h2><i class="fas fa-graduation-cap"></i> Educación y Certificaciones</h2>
+                <p>Formación académica y desarrollo profesional</p>
+            </div>
+
+            <div class="education-grid">
+                <div class="education-card" data-aos="zoom-in">
+                    <div class="education-icon degree">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h3>Bachiller en Ingeniería de Sistemas</h3>
+                    <h4>Universidad Tecnológica de Perú</h4>
+                    <p class="education-date">2020 - 2025</p>
+                    <p class="education-description">Especialización en Análisis de Datos y Sistemas de Información</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Habilidades Section -->
+        <section id="habilidades" class="content-section">
+            <div class="section-header" data-aos="fade-down">
+                <h2><i class="fas fa-code"></i> Habilidades Técnicas</h2>
+                <p>Stack tecnológico y competencias profesionales</p>
+            </div>
+
+            <div class="skills-container">
+                <div class="skills-category" data-aos="fade-right">
+                    <h3><i class="fas fa-database"></i> Bases de Datos & Cloud</h3>
+                    <div class="skill-item-new">
+                        <span class="skill-name">BigQuery</span>
+                        <span class="skill-level advanced">Intermedio</span>
+                    </div>
+                    <div class="skill-item-new">
+                        <span class="skill-name">SQL / SQL Server</span>
+                        <span class="skill-level advanced">Intermedio</span>
+                    </div>
+                    <div class="skill-item-new">
+                        <span class="skill-name">MySQL / Oracle</span>
+                        <span class="skill-level advanced">Intermedio</span>
+                    </div>
+                    <div class="skill-item-new">
+                        <span class="skill-name">AWS / GCP</span>
+                        <span class="skill-level advanced">Intermedio</span>
+                    </div>
+                </div>
+
+                <div class="skills-category" data-aos="fade-left">
+                    <h3><i class="fas fa-chart-bar"></i> Análisis & Visualización</h3>
+                    <div class="skill-item-new">
+                        <span class="skill-name">Power BI / DAX</span>
+                        <span class="skill-level advanced">Intermedio</span>
+                    </div>
+                    <div class="skill-item-new">
+                        <span class="skill-name">Looker Studio</span>
+                        <span class="skill-level advanced">Avanzado</span>
+                    </div>
+                    <div class="skill-item-new">
+                        <span class="skill-name">Excel Avanzado / VBA</span>
+                        <span class="skill-level advanced">Avanzado</span>
+                    </div>
+                    <div class="skill-item-new">
+                        <span class="skill-name">Tableau</span>
+                        <span class="skill-level intermediate">Intermedio</span>
+                    </div>
+                    <div class="skill-item-new">
+                        <span class="skill-name">Figma</span>
+                        <span class="skill-level intermediate">Intermedio</span>
+                    </div>
+                </div>
+
+                <div class="skills-category" data-aos="fade-right">
+                    <h3><i class="fas fa-code"></i> Programación & ETL</h3>
+                    <div class="skill-item-new">
+                        <span class="skill-name">Python (Pandas, NumPy)</span>
+                        <span class="skill-level advanced">Intermedio</span>
+                    </div>
+                    <div class="skill-item-new">
+                        <span class="skill-name">Google Apps Script</span>
+                        <span class="skill-level advanced">Intermedio</span>
+                    </div>
+                    <div class="skill-item-new">
+                        <span class="skill-name">REST APIs</span>
+                        <span class="skill-level advanced">Intermedio</span>
+                    </div>
+                    <div class="skill-item-new">
+                        <span class="skill-name">Machine Learning</span>
+                        <span class="skill-level intermediate">Intermedio</span>
+                    </div>
+                    <div class="skill-item-new">
+                        <span class="skill-name">R Programming</span>
+                        <span class="skill-level basic">Básico</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Proyectos Section -->
+        <section id="proyectos" class="content-section">
+            <div class="section-header" data-aos="fade-down">
+                <h2><i class="fas fa-folder-open"></i> Proyectos Destacados</h2>
+                <p>Portfolio de trabajos y logros principales</p>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card" data-aos="flip-left">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop"
+                            alt="Proyecto Analytics">
+                        <div class="project-overlay">
+                            <a href="https://kevinleandrodl.github.io/dashboard_project_personal/" target="_blank"
+                                class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Sistema de Detección de Fraude - BBVA</h3>
+                        <p>Implementación de modelos analíticos con Python y APIs de ML para identificar comportamientos
+                            atípicos en transacciones bancarias.</p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>BigQuery</span>
+                            <span>Machine Learning</span>
+                            <span>Looker</span>
+                        </div>
+                        <div class="project-stats">
+                            <span><i class="fas fa-chart-line"></i> 60% reducción tiempo</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="flip-left" data-aos-delay="100">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop"
+                            alt="Dashboard KPIs">
+                        <div class="project-overlay">
+                            <a href="https://kevinleandrodl.github.io/dashboard_project_personal/" target="_blank"
+                                class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Dashboard de KPIs Transaccionales - IZIPAY</h3>
+                        <p>Sistema integral de monitoreo con Power BI y DAX avanzado para detección de anomalías en
+                            tiempo real.</p>
+                        <div class="project-tags">
+                            <span>Power BI</span>
+                            <span>DAX</span>
+                            <span>SQL Server</span>
+                            <span>Python</span>
+                        </div>
+                        <div class="project-stats">
+                            <span><i class="fas fa-clock"></i> Tiempo real</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="flip-left" data-aos-delay="200">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop"
+                            alt="Pipeline ETL">
+                        <div class="project-overlay">
+                            <a href="https://kevinleandrodl.github.io/dashboard_project_personal/" target="_blank"
+                                class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Pipeline ETL Automatizado - RIMAC</h3>
+                        <p>Sistema automatizado de procesamiento de siniestros y pólizas en Google Cloud con BigQuery.
+                        </p>
+                        <div class="project-tags">
+                            <span>BigQuery</span>
+                            <span>Python</span>
+                            <span>Google Cloud</span>
+                            <span>ETL</span>
+                        </div>
+                        <div class="project-stats">
+                            <span><i class="fas fa-tachometer-alt"></i> 75% más rápido</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="flip-left" data-aos-delay="300">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1557821552-17105176677c?w=800&h=600&fit=crop"
+                            alt="Sistema Alerta">
+                        <div class="project-overlay">
+                            <a href="https://kevinleandrodl.github.io/dashboard_project_personal/" target="_blank"
+                                class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Sistema de Alerta Temprana - PUCP</h3>
+                        <p>Pipeline ETL en Python y MySQL para integración de datos financieros con reducción de errores
+                            del 95%.</p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>MySQL</span>
+                            <span>Power BI</span>
+                            <span>ETL</span>
+                        </div>
+                        <div class="project-stats">
+                            <span><i class="fas fa-check-circle"></i> 95% menos errores</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacto Section -->
+        <section id="contacto" class="content-section">
+            <div class="section-header" data-aos="fade-down">
+                <h2><i class="fas fa-envelope"></i> Información de Contacto</h2>
+                <p>Conectemos y trabajemos juntos</p>
+            </div>
+
+            <div class="contact-container">
+                <div class="contact-info" data-aos="fade-right">
+                    <h3>Datos de Contacto</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>kevinleandrodl@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Teléfono</h4>
+                            <p>+51 994 266 792</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Ubicación</h4>
+                            <p>Lima, Perú</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>LinkedIn</h4>
+                            <p>linkedin.com/in/kevinleandrodl</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-social">
+                        <a href="https://www.linkedin.com/in/kevinleandrodl/" target="_blank" class="social-btn"><i
+                                class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/kevinleandrodl" target="_blank" class="social-btn"><i
+                                class="fab fa-github"></i></a>
+                        <a href="mailto:kevinleandrodl@gmail.com" class="social-btn"><i class="fas fa-envelope"></i></a>
+                        <a href="https://wa.me/51994266792" target="_blank" class="social-btn"><i
+                                class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-form" data-aos="fade-left">
+                    <h3>Envíame un Mensaje</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name"><i class="fas fa-user"></i> Nombre</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email"><i class="fas fa-envelope"></i> Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject"><i class="fas fa-tag"></i> Asunto</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message"><i class="fas fa-comment"></i> Mensaje</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">
+                            <i class="fas fa-paper-plane"></i> Enviar Mensaje
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="javascript.js"></script>
+</body>
+
+</html>
